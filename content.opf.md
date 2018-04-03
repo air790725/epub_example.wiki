@@ -34,10 +34,10 @@ opf (Open Packaging Format) 為電子書必要檔案，檔名雖可更改，但�
 </package>
 ```
 ### opf schemas & namespaces
-opf 須使用 `http://www.idpf.org/2007/opf` 為命名空間，且其 metadata 須在 DCIM (Dublin Core Metadata Initiative) 的命名空間 `http://purl.org/dc/elements/1.1/` 底下
+opf 須使用 `http://www.idpf.org/2007/opf` 為命名空間，而 metadata 則在 DCIM (Dublin Core Metadata Initiative) 的命名空間 `http://purl.org/dc/elements/1.1/` 底下
 
 ## \<metadata\>
-Dublin Core 定義一組常用的項目來描述多種數位內容 (不屬於 epub 規範)，這些項目可在 opf 中的 `<metadata>` 中被定義：
+Dublin Core 定義一組常用項目來描述多種數位內容 (不屬於 epub 規範)，這些項目可在 opf 的 `<metadata>` 中被定義：
 ```xml
 ...
 <metadata>
@@ -48,7 +48,7 @@ Dublin Core 定義一組常用的項目來描述多種數位內容 (不屬於 ep
 </metadata>
 ...
 ```
-`title` 與 `identifier` 是必要項目。依 epub 規範：identifier 必須是唯一值，由書籍創造者提供。對出版商來說，一般會使用包含 ISBN 在內的一組字串；而對於其他書籍創造者來說，可考慮使用 URL 或一組隨機產生的 unique user ID (UUID)。
+`title` 與 `identifier` 是必要項目。依規範：identifier 必須是唯一值，由書籍創造者提供。出版商一般會使用含 ISBN 在內的一組字串；而其他書籍創造者可考慮使用 URL 或一組隨機產生的 unique user ID (UUID)。
 > 注意：dc:identifier 的 `id` 須對應 \<package\> 的 `unique-identifier`。
 
 其他可選擇加入的 metadata 如下：
