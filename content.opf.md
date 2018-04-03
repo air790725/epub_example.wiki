@@ -56,7 +56,7 @@ Dublin Core 定義一組常用的項目來描述多種數位內容 (不屬於 ep
 > 加入一個 `name = ”cover”` 的 meta 元素並非 epub 直接規範，但一般建議用這種方式使封面頁較容易被找到。有些 epub 閱讀器喜歡使用圖片為封面頁，但也有部分使用內含圖片的 xhtml。上面的範例直接指向圖片，meta 元素的 content 屬性須和 `manifest` 裡的圖片檔 id 屬性一致。
 
 
-### <manifest>
+### `<manifest>`
 opf 的 manifest 列出所有在 epub 內容中可被找到的資源(含 metadata)，通常指的就是列出電子書中包含文本內容的 xhtml 加上相關的媒體檔案(例如圖片)。此外 epub 鼓勵透過 css 來編排書籍內容，因此 css 檔案也必須被包含進 manifest 裡。也就是說，所有會進到電子書的檔案都應被列在 manifest 中。
 ```xml
 ...
@@ -78,7 +78,7 @@ epub 支援四種核心的影像格式：
 * gif
 * svg
 
-### <spine>
+### `<spine>`
 manifest 已經告訴閱讀器哪些檔案是電子書的內容，接著再透過 spine 告訴閱讀器這些內容的讀取順序(即閱讀順序)
 ```xml
 ...
@@ -92,7 +92,7 @@ manifest 已經告訴閱讀器哪些檔案是電子書的內容，接著再透�
 * spine 的 `toc` 屬性是必須的，它參考 manifest 中指向 ncx 檔案的 item 的 id 屬性。
 * linear 屬性指出該 item 是否被視為閱讀順序的一部分。建議封面頁定義為 `linear = “no”`，這樣閱讀時，便不需從封面頁開始翻頁。
 
-### <guide>
+### `<guide>`
 opf 的最後一部分是 guide，雖然非必要，但建議加入。
 ```xml
 ...
