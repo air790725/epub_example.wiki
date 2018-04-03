@@ -97,7 +97,7 @@ Dublin Core 定義一組常用項目來描述多種數位內容 (不屬於 epub 
 ```
 * 每個 \<itemref\> 都有一個必要的 `idref` ，必須與 \<manifest\> 中 \<item\> 的 `id` 一致。
 * \<spine\> 的 `toc` 是必須的，必須與 \<manifest\> 中指向 `toc.ncx` 的 \<item\> 的 id 一致。
-* linear 指出該 \<item\> 是否被視為閱讀順序的一部分。建議將封面定義為 `linear = “no”`，這樣閱讀時便不用再從封面開始翻頁。
+* linear 指出 \<item\> 是否被視為閱讀順序的一部分。建議將封面定義為 `linear = “no”`，這樣閱讀時便不用再從封面開始翻頁。
 
 ## \<guide\>
 最後一部分是 guide，雖然非必要，但建議加入。
