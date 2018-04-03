@@ -1,4 +1,4 @@
-一個基本的 epub 須包含幾個特定的目錄及檔案，檔名與檔案位置皆受到嚴格規範：
+一個電子書須包含幾個特定的目錄及檔案，並受到嚴格規範：
 ```
 META-INF/
   container.xml
@@ -8,7 +8,7 @@ OEBPS/
   xxx.xhtml
 mimetype
 ```
-> OEBPS (Open eBook Publication Structure) 目錄並非必要規範，但一般建議這麼做：將與電子書內容相關的檔案 (如 xhtml, css, images...) 放入 `OEBPS/` 中。
+> OEBPS (Open eBook Publication Structure) 目錄並非必要的規範，但一般建議這麼做：將與電子書內容相關的檔案 (如 xhtml, css, images...) 放入 `OEBPS/` 中。
 
 
 ***
