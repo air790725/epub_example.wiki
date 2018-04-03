@@ -1,4 +1,4 @@
-opf 為電子書必要檔案，檔名雖可更改，但普遍命名為 `content.opf`，負責指出電子書內容的資源，如 xhtml, image 等，也指向其他 metadata  (如 Navigation Center eXtended, NCX)。
+opf (Open Packaging Format) 為電子書必要檔案，檔名雖可更改，但普遍命名為 `content.opf`，負責指出電子書內容的資源，如 xhtml, image 等，也指向其他 metadata  (如 Navigation Center eXtended, NCX)。
 
 內容大致如下：
 ```xml
