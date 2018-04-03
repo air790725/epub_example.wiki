@@ -78,7 +78,7 @@ Dublin Core 定義一組常用項目來描述多種數位內容 (不屬於 epub 
 ...
 ```
 
-> 進階的 manifest 範例可能有更多的 xhtml、css 、image，無論多少檔案，記得一定要記得加入 `toc.ncx`。
+> 進階的 \<manifest\> 範例可能有更多的 xhtml、css 、image，無論多少檔案，記得一定要記得加入 `toc.ncx`。
 >> 注意：所有項目都有個適當的 media-type，這個值是必要的，且 xhtml 的 media-type 必須為 `application/xhtml+xml`。
 
 * epub 支援四種核心的影像格式：jpeg、png、gif、svg
@@ -95,8 +95,8 @@ Dublin Core 定義一組常用項目來描述多種數位內容 (不屬於 epub 
 </spine>
 ...
 ```
-* 每個 \<itemref\> 都有一個必要的 `idref` 屬性，必須與 \<manifest\> 中 \<item\> 的 `id` 屬性一致。
-* \<spine\> 的 `toc` 屬性是必須的，必須與 \<manifest\> 中指向 `toc.ncx` 的 \<item\> 的 id 屬性一致。
+* 每個 \<itemref\> 都有一個必要的 `idref` ，必須與 \<manifest\> 中 \<item\> 的 `id` 一致。
+* \<spine\> 的 `toc` 是必須的，必須與 \<manifest\> 中指向 `toc.ncx` 的 \<item\> 的 id 一致。
 * linear 指出該 \<item\> 是否被視為閱讀順序的一部分。建議將封面定義為 `linear = “no”`，這樣閱讀時便不用再從封面開始翻頁。
 
 ## \<guide\>
