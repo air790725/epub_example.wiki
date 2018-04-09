@@ -5,6 +5,12 @@ epub 是由國際數位出版論壇 (International Digital Publishing Forum, IDP
 ***
 
 ## epub 的架構
+epub 主要由 OCF、OPS、OPF 三個規範組成
+* OCF (Open Container Format) - 以 zip 封裝所有檔案，完成一個 epub 容器。
+* OPF (Open Packaging Format) - 以 xml 描述 epub 的檔案結構，將各種元件連結在一起。 
+* OPS (Open Publication Structure) - 以 xhtml、css... 建構電子書內容，確保內容一致性。
+> 先有最底層的 OPS 內容，接著再透過 OPF 提供導覽和目錄，最後由 OCF 進行封裝，完成一個 epub 檔。
+
 一個 epub 須包含幾個特定的目錄及檔案，並受到嚴格的規範：
 ```
 META-INF/
@@ -15,7 +21,7 @@ OEBPS/
   xxx.xhtml
 mimetype
 ```
-> OEBPS (Open eBook Publication Structure) 目錄並非必要的規範，但一般建議這麼做：將與電子書內容相關的檔案 (如 xhtml, css, image...) 放入 `OEBPS/` 中。
+> 在一些開發工具中，會將 OPF 和 OPS 合併為一個 `OEBPS/` (Open eBook Publication Structure) 目錄，此並非必要規範。
 
 ***
 
